@@ -1,0 +1,6 @@
+{
+  "name": "Airline Booking",
+  "description": "Simple and clean Indian Flight Booking system with flight search, price analytics, passenger management, e-ticket reservations, and user authentication.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
